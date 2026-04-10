@@ -1,0 +1,92 @@
+# 🔹 Python Bytecode
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# 🔹 Virtual Environment (venv)
+
+venv/
+.env/
+.envrc
+
+# 🔹 Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# 🔹 Data Files (ignore large datasets)
+
+data/
+*.csv
+*.xlsx
+*.json
+*.parquet
+
+# 🔹 Model Files
+
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# 🔹 Logs
+
+logs/
+*.log
+
+# 🔹 OS Files
+
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE / Editor Files
+
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# 🔹 Python Packaging
+
+build/
+dist/
+*.egg-info/
+
+# 🔹 Cache & Temp Files
+
+.cache/
+*.tmp
+*.temp
+
+# 🔹 Environment Variables
+
+.env
+
+# 🔹 Matplotlib / Seaborn cache
+
+.matplotlib/
+
+# 🔹 pytest
+
+.pytest_cache/
+
+# 🔹 mypy / type checking
+
+.mypy_cache/
+
+# 🔹 coverage reports
+
+htmlcov/
+.coverage
+.coverage.*
+
+# 🔹 ML Experiment Tracking (optional)
+
+mlruns/
+wandb/
+
+# 🔹 Streamlit / Dash (if used)
+
+.streamlit/
